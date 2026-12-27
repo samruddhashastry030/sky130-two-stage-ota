@@ -58,7 +58,7 @@ with a nulling resistor. A poly resistor sets the bias current.
 - **Sizing:** gm/Id method, using curves simulated from the SKY130 models.
 - **M6 is 10 × M4** because it carries about 10 × the current, which keeps the two gate voltages equal
   and avoids a systematic offset.
-- **Rz** raises the phase margin from 65.0° (Rz = 1 Ω) to 72.9°.
+- **Rz** raises the phase margin from 65.0° (Rz = 1 Ω) to 72.9°, simulated with ideal bias, Rz and Cc.
 - **The bottom plate of Cc** connects to the output, away from the sensitive first-stage output.
 
 ## Known limits
