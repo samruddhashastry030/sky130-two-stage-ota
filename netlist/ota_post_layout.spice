@@ -1,0 +1,68 @@
+* NGSPICE file created from ota_pex.ext - technology: sky130A
+
+.subckt ota_pex vdd vss inn inp out
+X0 vdd XM5.G vss sky130_fd_pr__res_xhigh_po_0p35 l=18.5
+X1 vdd XM2.S out vdd sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X2 vdd XM2.S out vdd sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X3 vdd XM2.S out vdd sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X4 XM1.S inn XM1.D vss sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=1
+X5 XM2.S XM1.S vdd vdd sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X6 out XM5.G vss vss sky130_fd_pr__nfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X7 out XM5.G vss vss sky130_fd_pr__nfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X8 out XM5.G vss vss sky130_fd_pr__nfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X9 XM5.G XM5.G vss vss sky130_fd_pr__nfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X10 vdd XM2.S out vdd sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X11 vdd XM2.S out vdd sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X12 XM2.S inp XM1.D vss sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=1
+X13 XM1.D XM5.G vss vss sky130_fd_pr__nfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X14 vdd XM2.S out vdd sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X15 vdd XM2.S out vdd sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X16 out XM5.G vss vss sky130_fd_pr__nfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X17 out XM5.G vss vss sky130_fd_pr__nfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X18 vdd XM2.S out vdd sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X19 XM1.S XM1.S vdd vdd sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X20 XRz.R1 XM2.S vss sky130_fd_pr__res_high_po_0p69 l=4.2
+X21 XRz.R1 out sky130_fd_pr__cap_mim_m3_1 l=22.2 w=22.2
+X22 vdd XM2.S out vdd sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X23 vdd XM2.S out vdd sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+C0 inp XM2.S 0.14165f
+C1 out XRz.R1 43.9067f
+C2 inp vdd 0.00117f
+C3 XM2.S vdd 10.2166f
+C4 XM1.S XM5.G 0.00319f
+C5 inp XM1.D 0.58357f
+C6 out XM2.S 6.46987f
+C7 out vdd 6.24065f
+C8 inp inn 0.18079f
+C9 XM2.S XM1.D 0.12366f
+C10 XM1.D vdd 0.00315f
+C11 XM2.S inn 0
+C12 inn vdd 0.00621f
+C13 XRz.R1 XM5.G 0.01704f
+C14 inp XM5.G 0.062f
+C15 XM1.D inn 0.16908f
+C16 XM2.S XM5.G 0.13552f
+C17 vdd XM5.G 0.03198f
+C18 XRz.R1 XM1.S 0.01646f
+C19 out XM5.G 2.86019f
+C20 inp XM1.S 0.01673f
+C21 XM1.D XM5.G 0.6312f
+C22 XM2.S XM1.S 0.29656f
+C23 inn XM5.G 0.01042f
+C24 XM1.S vdd 2.50372f
+C25 out XM1.S 0.01746f
+C26 XM1.S XM1.D 0.13644f
+C27 XRz.R1 XM2.S 0.04504f
+C28 XRz.R1 vdd 0.16821f
+C29 XM1.S inn 0.16544f
+C30 out vss 17.1141f
+C31 inp vss 1.806f
+C32 inn vss 1.47064f
+C33 vdd vss 34.0001f
+C34 XM1.D vss 2.73338f
+C35 XRz.R1 vss 3.53456f
+C36 XM2.S vss 3.01711f
+C37 XM1.S vss 1.32529f
+C38 XM5.G vss 9.7516f
+.ends
+
